@@ -1,6 +1,6 @@
 
 .section-hero{
-    background-image: url(asset-monochrome/bg-image-hero.png);
+    background-image: url('asset-monochrome/bg-image-hero.png');
     background-size: cover;
     background-repeat: no-repeat;
     height: 100vh; /* 100% de la haueur de l'écran */
